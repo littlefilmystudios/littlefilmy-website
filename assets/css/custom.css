@@ -237,6 +237,16 @@
    top of its bio; About opts back into Webflow's centring further down. */
 .grid-subsection { grid-template-rows: minmax(438px, auto); align-items: start; }
 
+/* The About heading was followed by 300px of black before the first line of
+   copy: the section's own 140px top margin, and then Webflow's 145px of
+   padding above every .grid-subsection stacked on top of it. That padding is
+   there to separate each block from the divider above it, and the first block
+   has no divider above it — only the heading. Drop it and About opens at the
+   same distance below its heading as Films, Commercials and the rest.
+   The label stays centred against the copy: both start at the top of the row
+   and the 208px below is padding on the grid, not on either half. */
+.grid-subsection--intro { padding-top: 0; }
+
 /* The 208px gap under the intro copy is a margin on the copy itself, so it
    counts towards the grid row and left the centred label sitting half that —
    104px — below the middle of the text. Hand the gap to the row instead: the
