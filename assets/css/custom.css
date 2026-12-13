@@ -291,6 +291,14 @@
     margin-top: 0;
     margin-right: 0;
     padding-left: 0;
+
+    /* Stacked, the portrait ran the full width of the column: 365px of a
+       390px phone, and Webflow's fixed 404px on a tablet, where it took half
+       the screen before a word of the bio appeared. Capped at 240px, and
+       held to 56vw below about 430px so the smallest phones get the same
+       proportion rather than a photo that still fills the screen. That is a
+       40-47% reduction at every width this rule covers. */
+    width: min(56vw, 240px);
   }
 }
 
